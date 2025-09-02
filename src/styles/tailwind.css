@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+.input { @apply w-full border rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-black/10; }
+.btn { @apply inline-flex items-center justify-center rounded-xl bg-black text-white px-4 py-2 hover:opacity-90 transition; }
+.card { @apply bg-white rounded-2xl shadow p-5; }
+.badge { @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium; }
+.badge-green { @apply badge bg-green-100 text-green-700; } .badge-yellow { @apply badge bg-yellow-100 text-yellow-700; }
+.badge-red { @apply badge bg-red-100 text-red-700; }
